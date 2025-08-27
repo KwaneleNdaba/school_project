@@ -20,7 +20,7 @@ const LoginPage = () => {
         // Simulate login process
         setTimeout(() => {
             setLoading(false);
-           router.replace("/admin")
+           router.replace("/admin/dashboard")
         }, 1500);
     };
 
